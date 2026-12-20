@@ -1,5 +1,5 @@
 
-# Hi, I'm Ashish Bonde 👋
+# Hi, I'm Ashish Sunil Bonde 👋
 
 ### Aspiring Data Analyst | B.Tech IT Graduate
 
