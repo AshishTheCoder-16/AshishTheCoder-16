@@ -29,5 +29,5 @@ I'm an aspiring Data Analyst passionate about working with data, solving problem
 To start my professional career as a Data Analyst and continuously improve my technical and analytical skills.
 
 ## 📫 Connect With Me
-- LinkedIn: www.linkedin.com/in/ashish-bonde-
+- LinkedIn: https://www.linkedin.com/in/ashish-bonde-b5262b331?utm_source=share_via&utm_content=profile&utm_medium=member_android
 - Email: ashishbonde86@gmail.com
